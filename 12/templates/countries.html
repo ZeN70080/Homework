@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Countries</title>
+</head>
+<body>
+    <h1>Top 5 Travel Destinations</h1>
+
+    <ul>
+        {% for place in places %}
+            <li>{{ place }}</li>
+        {% endfor %}
+    </ul>
+
+    <a href="{{ url_for('home') }}">Home</a> |
+    <a href="{{ url_for('contact') }}">Contact</a>
+</body>
+</html>

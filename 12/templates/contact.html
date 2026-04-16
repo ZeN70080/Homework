@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contact</title>
+</head>
+<body>
+    <h1>Contact the Travel Agent</h1>
+
+    {% if message %}
+        <p><strong>{{ message }}</strong></p>
+    {% endif %}
+
+    <form method="POST">
+        <label>Name:</label><br>
+        <input type="text" name="name" required><br><br>
+
+        <label>Email:</label><br>
+        <input type="email" name="email" required><br><br>
+
+        <label>Your message:</label><br>
+        <textarea name="text" required></textarea><br><br>
+
+        <button type="submit">Send</button>
+    </form>
+
+    <br>
+    <a href="{{ url_for('home') }}">Home</a> |
+    <a href="{{ url_for('countries') }}">Countries</a>
+</body>
+</html>
